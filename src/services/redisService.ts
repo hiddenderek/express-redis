@@ -97,7 +97,6 @@ class RedisService {
     return this.set(key, value, ttl);
   }
 
-  // DELETE method
   async delete(key: string): Promise<number> {
     try {
       return await pool.del(key);
